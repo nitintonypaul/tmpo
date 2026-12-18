@@ -22,9 +22,9 @@ from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.metrics import r2_score
 
 # ---------------- settings ----------------
-KT1_DIR = r"PATH_TO_K1"                                        
-QUESTIONS_CSV = r"PATH_TO_QUESTIONS.CSV"
-MODEL_FILE = r"reward_gb.joblib"
+KT1_DIR = r"C:\Users\nitin\Downloads\KT1"                                        
+QUESTIONS_CSV = r"C:\Users\nitin\Downloads\EdNet-Contents\contents\questions.csv"
+MODEL_FILE = r"terminal_reward.joblib"
 MAX_USERS = 5000          # students sampled (None = all, which is slower, would be used for final training)
 SESSION_GAP_MIN = 30      # gap that ends a session
 BREAK_MIN = 2             # unused
